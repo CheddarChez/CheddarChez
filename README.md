@@ -23,6 +23,6 @@
 
 ⟡𝐈𝐖𝐂 𝐢𝐟 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞𝐧’𝐭 𝐫𝐞𝐚𝐝 𝐦𝐲 [𝐥𝐨𝐧𝐠𝐞𝐫 𝐫𝐞𝐚𝐝𝐦𝐞](https://github.com/CheddarChez/Intro-)
 
-⟡[Click here for a font free small readme](
+⟡[Click here for a font free small readme](https://github.com/CheddarChez/No-font-cheddarchez)
 <img width="385" height="27" alt="image" src="https://github.com/user-attachments/assets/24506062-a2b1-4da0-88a2-0e284175e9c4" />
 
