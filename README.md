@@ -19,5 +19,5 @@
 
 ⟡𝐈𝐖𝐂 𝐢𝐟 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞𝐧’𝐭 𝐫𝐞𝐚𝐝 𝐦𝐲 𝐥𝐨𝐧𝐠𝐞𝐫 𝐫𝐞𝐚𝐝𝐦𝐞
 
-<img width="245" height="27" alt="image" src="https://github.com/user-attachments/assets/24506062-a2b1-4da0-88a2-0e284175e9c4" />
+<img width="300" height="27" alt="image" src="https://github.com/user-attachments/assets/24506062-a2b1-4da0-88a2-0e284175e9c4" />
 
