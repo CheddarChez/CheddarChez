@@ -1,3 +1,5 @@
+<img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/04ac860f-6ef4-4a61-8b15-007913b842db" />
+
 𝐇𝐞𝐥𝐥𝐨 𝐦𝐲 𝐧𝐚𝐦𝐞 𝐢𝐬 𝐎𝐥𝐢𝐯𝐞𝐫 𝐛𝐮𝐭 𝐲𝐚𝐥𝐥 𝐜𝐚𝐧 𝐜𝐚𝐥𝐥 𝐦𝐞 𝐑𝐢𝐝𝐝𝐥𝐞(𝐜𝐡𝐞𝐜𝐤 𝐦𝐲 [𝐞𝐧𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬](https://en.pronouns.page/@CheddarChez) 𝐟𝐨𝐫 𝐦𝐨𝐫𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧) 𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐬𝐨𝐦𝐞 𝐛𝐚𝐬𝐢𝐜 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐦𝐞!
 
 ⟡ 𝐓𝐡𝐞𝐲:𝐓𝐡𝐞𝐦 
