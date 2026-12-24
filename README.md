@@ -8,6 +8,7 @@
 
 
 
+
 𝐇𝐞𝐥𝐥𝐨 𝐦𝐲 𝐧𝐚𝐦𝐞 𝐢𝐬 𝐎𝐥𝐢𝐯𝐞𝐫 𝐛𝐮𝐭 𝐲𝐚𝐥𝐥 𝐜𝐚𝐧 𝐜𝐚𝐥𝐥 𝐦𝐞 𝐑𝐢𝐝𝐝𝐥𝐞(𝐜𝐡𝐞𝐜𝐤 𝐦𝐲 [𝐞𝐧𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬](https://en.pronouns.page/@CheddarChez) 𝐟𝐨𝐫 𝐦𝐨𝐫𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧) 𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐬𝐨𝐦𝐞 𝐛𝐚𝐬𝐢𝐜 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐦𝐞!
 
 ⟡ 𝐓𝐡𝐞𝐲:𝐓𝐡𝐞𝐦 
@@ -27,5 +28,7 @@
 ⟡𝐈𝐖𝐂 𝐢𝐟 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞𝐧’𝐭 𝐫𝐞𝐚𝐝 𝐦𝐲 [𝐥𝐨𝐧𝐠𝐞𝐫 𝐫𝐞𝐚𝐝𝐦𝐞](https://github.com/CheddarChez/Intro-)
 
 ⟡[Click here for a font free small readme](https://github.com/CheddarChez/No-font-cheddarchez)
-<img width="385" height="27" alt="image" src="https://github.com/user-attachments/assets/24506062-a2b1-4da0-88a2-0e284175e9c4" />
+
+<img width="1279" height="177" alt="image" src="https://github.com/user-attachments/assets/62a394e3-4750-4a08-a08b-084fdda19bdb" />
+
 
