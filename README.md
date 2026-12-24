@@ -5,7 +5,7 @@
 
 
 <img width="320" height="10" alt="image" src="https://github.com/user-attachments/assets/81ed6686-a651-4e7e-8a25-abc8bfbc7d32" />
-<img width="320" height="10" alt="image" src="https://github.com/user-attachments/assets/1a5fc449-8092-4ca1-87c1-3585280887e4" />
+
 
 
 𝐇𝐞𝐥𝐥𝐨 𝐦𝐲 𝐧𝐚𝐦𝐞 𝐢𝐬 𝐎𝐥𝐢𝐯𝐞𝐫 𝐛𝐮𝐭 𝐲𝐚𝐥𝐥 𝐜𝐚𝐧 𝐜𝐚𝐥𝐥 𝐦𝐞 𝐑𝐢𝐝𝐝𝐥𝐞(𝐜𝐡𝐞𝐜𝐤 𝐦𝐲 [𝐞𝐧𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬](https://en.pronouns.page/@CheddarChez) 𝐟𝐨𝐫 𝐦𝐨𝐫𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧) 𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐬𝐨𝐦𝐞 𝐛𝐚𝐬𝐢𝐜 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐦𝐞!
