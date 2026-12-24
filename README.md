@@ -1,8 +1,11 @@
-<img width="385" height="29" alt="image" src="https://github.com/user-attachments/assets/9037261b-0006-4611-8518-ab85f1847a0e" />
+<img width="1280" height="120" alt="image" src="https://github.com/user-attachments/assets/bd0704e2-21a8-430f-a22d-b2d4d50d02e8" />
 
-<img width="385" height="200" alt="image" src="https://github.com/user-attachments/assets/04ac860f-6ef4-4a61-8b15-007913b842db" />
 
-<img width="800" height="34" alt="image" src="https://github.com/user-attachments/assets/0fd6b85e-5653-4979-94f5-8f3e38577744" />
+<img width="735" height="537" alt="image" src="https://github.com/user-attachments/assets/d7b239bb-06e8-413b-acd1-1121380aa130" />
+
+
+<img width="320" height="10" alt="image" src="https://github.com/user-attachments/assets/81ed6686-a651-4e7e-8a25-abc8bfbc7d32" />
+<img width="320" height="10" alt="image" src="https://github.com/user-attachments/assets/1a5fc449-8092-4ca1-87c1-3585280887e4" />
 
 
 𝐇𝐞𝐥𝐥𝐨 𝐦𝐲 𝐧𝐚𝐦𝐞 𝐢𝐬 𝐎𝐥𝐢𝐯𝐞𝐫 𝐛𝐮𝐭 𝐲𝐚𝐥𝐥 𝐜𝐚𝐧 𝐜𝐚𝐥𝐥 𝐦𝐞 𝐑𝐢𝐝𝐝𝐥𝐞(𝐜𝐡𝐞𝐜𝐤 𝐦𝐲 [𝐞𝐧𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬](https://en.pronouns.page/@CheddarChez) 𝐟𝐨𝐫 𝐦𝐨𝐫𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧) 𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐬𝐨𝐦𝐞 𝐛𝐚𝐬𝐢𝐜 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐦𝐞!
